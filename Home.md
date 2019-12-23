@@ -15,4 +15,4 @@ Instruções da moderação das outorgas onerosas das Operações Urbanas.
  * [Em análise](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=2)
  * [Checklist](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=1)
  * [Indeferido](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=3)
-3. Acompanhamento individual
+3. [Acompanhamento individual](https://github.com/SPURB/outorga-moderacao/wiki/Acompanhamento-individual)
