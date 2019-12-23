@@ -6,3 +6,5 @@
 3. Copie a url desta página. Isto pode ser distribuído e usado como um documento de acompanhamento individual:
 
 `https://spurb.github.io/relatorios/ouc-faria-lima/número-de-id-do-interessado`
+
+> Veja um [exemplo](https://spurb.github.io/relatorios/ouc-faria-lima/740).
