@@ -1,8 +1,8 @@
-Cadastro
+# Cadastro
  - [Criar](https://github.com/SPURB/outorga-moderacao/wiki/Criar-novo-cadastro)
  - [Editar](https://github.com/SPURB/outorga-moderacao/wiki/Editar-cadastro)
 
-Relatórios:
+# Relatórios:
  * [Resumo](https://spurb.github.io/relatorios/ouc-faria-lima/controle-de-estoques-aca)
     * [Consumido](https://spurb.github.io/relatorios/ouc-faria-lima/?IdStatus=4)
     * [Em análise](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=2)
