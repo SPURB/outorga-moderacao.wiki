@@ -10,7 +10,7 @@ Instruções da moderação das outorgas onerosas das Operações Urbanas.
 ## Relatórios
 > **Esta seção é pública**. Todos os links desta seção são públicos e podem ser distribuídos. 
  * [Relatórios OUCFL](https://spurb.github.io/relatorios/?section=oucfl)
- * [Resumo geral de estoque](https://spurb.github.io/relatorios/ouc-faria-lima/controle-de-estoques-aca)
+ * [Resumo](https://spurb.github.io/relatorios/ouc-faria-lima/controle-de-estoques-aca)
     * [Consumido](https://spurb.github.io/relatorios/ouc-faria-lima/?IdStatus=4)
     * [Em análise](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=2)
     * [Checklist](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=1)
