@@ -1,12 +1,14 @@
 # Índice
 Instruções da moderação das outorgas onerosas das Operações Urbanas. 
-> **Esta é uma aplicação interna da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da São Paulo Urbanismo.
 
 ## Cadastro
+> **Esta seção é de uso interno da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da São Paulo Urbanismo.
+Acessando os formulários para atualização do sistema
 1. [Criar um novo cadastro](https://github.com/SPURB/outorga-moderacao/wiki/Criar-novo-cadastro)
 2. [Editar um cadastro](https://github.com/SPURB/outorga-moderacao/wiki/Editar-cadastro)
 
 ## Relatórios
+> **Esta seção é pública**. Todos os links desta seção são públicos e podem ser distribuídos. 
 1. [Resumo geral de estoque](https://spurb.github.io/relatorios/ouc-faria-lima/controle-de-estoques-aca)
 2. Listas de interessados:
  * [Consumido](https://spurb.github.io/relatorios/ouc-faria-lima/?IdStatus=4)
