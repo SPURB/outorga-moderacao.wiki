@@ -1,7 +1,7 @@
 # Criar um novo cadastro
 Instruções para criar um novo cadastro. 
 1. Acesse o [ambiente de moderação](http://spurbsp198/outorga-moderacao/)
-2. Acesse o formulário pelo botão
+2. Acesse o formulário pelo botão no rodapé da página
 
 ![botão para criar cadastro](https://raw.githubusercontent.com/SPURB/wiki-assets/master/outorga/wiki/btn-criar-cadastro.png)
 
