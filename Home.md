@@ -7,7 +7,7 @@ Instruções da moderação das outorgas onerosas das Operações Urbanas.
 2. [Editar um cadastro](https://github.com/SPURB/outorga-moderacao/wiki/Editar-cadastro)
 
 ## Relatórios
-1. Resumo geral de estoque
+1. [Resumo geral de estoque](https://spurb.github.io/relatorios/ouc-faria-lima/controle-de-estoques-aca)
 2. Listas de interessados:
  * [Consumido](https://spurb.github.io/relatorios/ouc-faria-lima/?IdStatus=4)
  * [Em análise](https://spurb.github.io/relatorios/ouc-faria-lima?IdStatus=2)
