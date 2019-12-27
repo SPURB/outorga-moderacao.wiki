@@ -5,7 +5,9 @@ Instruções para criar um novo cadastro.
 
 ![botão para criar cadastro](https://raw.githubusercontent.com/SPURB/wiki-assets/master/outorga/wiki/btn-criar-cadastro.png)
 
-3. Preencha o formulário
+3. Prencha o seu número de acesso da Prodam (o mesmo usuário utilizado para acessar o seu computador na rede)
+
+4. Preencha o formulário
 
 ## Cuidados
  - Não esquecer de selecionar os campos pré-determinados (situação, operação urbana e tipo de pedido)
