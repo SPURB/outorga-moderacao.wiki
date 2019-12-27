@@ -5,6 +5,8 @@ Instruções para criar um novo cadastro.
 
 ![Acesso para edição](https://raw.githubusercontent.com/SPURB/wiki-assets/master/outorga/wiki/acesso-edicao.png)
 
+3. Prencha o seu número de acesso da Prodam (o mesmo usuário utilizado para acessar o seu computador na rede)
+4. Preencha o formulário
 
 ## Cuidados
  - Corrigir erros caso o formulário os aponte
