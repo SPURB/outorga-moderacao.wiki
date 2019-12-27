@@ -2,7 +2,7 @@
 Instruções da moderação das outorgas onerosas das Operações Urbanas. 
 
 ## Cadastro
-> **Esta seção é de uso interno da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da empresa.
+> **Esta aplicação é de uso interno da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da empresa.
 
  * [Criar](https://github.com/SPURB/outorga-moderacao/wiki/Criar-novo-cadastro)
  * [Editar](https://github.com/SPURB/outorga-moderacao/wiki/Editar-cadastro)
