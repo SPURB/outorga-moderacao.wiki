@@ -1,8 +1,14 @@
-# Índice
-Instruções da moderação das outorgas onerosas das Operações Urbanas. 
+# Apresentação
+
+Sistema interno da São Paulo Urbanismo de moderação das outorgas onerosas das Operações Urbanas. 
+
+Da intranet acesse http://spurbsp198/outorga-moderacao/ ou siga as instruções abaixo. Os acessos são controlados pela NTI-SPURB.
+
+<a href="http://spurbsp198/outorga-moderacao/"><img src="https://user-images.githubusercontent.com/4117768/71931822-6ac21a00-317d-11ea-988e-cd27b597d320.png"></a>
+
+> **Esta aplicação é de uso interno da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da empresa.
 
 ## Cadastro
-> **Esta aplicação é de uso interno da São Paulo Urbanismo**. Nenhuma das instruções funcionará fora da rede da empresa.
 
  * [Criar](https://github.com/SPURB/outorga-moderacao/wiki/Criar-novo-cadastro)
  * [Editar](https://github.com/SPURB/outorga-moderacao/wiki/Editar-cadastro)
